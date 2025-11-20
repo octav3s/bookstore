@@ -19,7 +19,9 @@ public class BookstoreController {
     }
 
     @PostMapping("/save")
-    public String saveBook(BookstoreModels book) {
+
+    public String saveBook(BookstoreModels book) 
+    {
         repo.save(book);
         return "redirect:/books";
     }
